@@ -1,0 +1,20 @@
+name: Update GitHub Stats (Private Included)
+
+on:
+  schedule:
+    - cron: "0 4 * * *" # Se actualiza cada día a las 04:00 UTC
+  workflow_dispatch:    # Permite ejecutarlo manualmente al instante
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate GitHub Stats SVG
+        uses: jstrieb/github-stats@v1
+        env:
+          GITHUB_TOKEN: ${{ secrets.STATS_TOKEN }}
+          GITHUB_ACTOR: SoriDevp
+          EXCLUDED_LANGS: HTML,CSS

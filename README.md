@@ -63,7 +63,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/logo-full-dark.svg" height="36" alt="Methodia" />
+      <img src="./assets/logo-full-dark.svg" height="36" alt="Methodis" />
       <br />
       <sub>Estado: <b>En desarrollo activo</b></sub>
       <p>Proyecto de software actualmente en fase de desarrollo activo y arquitectura privada.</p>

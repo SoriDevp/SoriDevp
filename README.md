@@ -41,7 +41,7 @@
 ### ⚡ Stack Tecnológico
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,ts,react,nextjs,nodejs,postgres,mysql,docker,linux,git&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=java,spring,php,laravel,ts,react,nextjs,nodejs,redis,sqlite,postgres,mysql,docker,linux,git&theme=dark" alt="Tech Stack" />
 </div>
 
 ---
@@ -55,21 +55,28 @@
         <img src="./assets/sunops_complete.webp" height="36" alt="SunOps" />
       </a>
       <br />
-      <sub>Organización: <b>NyeStudio</b></sub>
-      <p>Sistema integral de gestión operativa, QA/QC y puesta en marcha para equipos de ingeniería e instalación fotovoltaica.</p>
+     <sub>Organización: <a href="https://github.com/NyeStudio"> <img src="./assets/nyestudio-logo.svg" height="20" alt="NyeStudio" /> <b>NyeStudio</b></a></sub>
+      <br />
+       <sub>Estado: <b>En pruebas</b></sub>
+      <br />
+      <p>Plataforma para Ingeniería de Obra Solar, Comisionado y Mantenimiento Técnico (O&M).</p>
       <p>
         <img src="https://img.shields.io/badge/Core-Private_Repo-161b22?style=flat-square&logo=github&logoColor=8b949e" alt="Private Repo" />
-        <a href="https://github.com/NyeStudio/SunOps_docs"><img src="https://img.shields.io/badge/Docs-Público-0d1117?style=flat-square&color=00d8ff" alt="SunOps Docs" /></a>
+        <a href="https://github.com/NyeStudio/SunOps"><img src="https://img.shields.io/badge/Docs-Público-0d1117?style=flat-square&color=00d8ff" alt="SunOps" /></a>
+        <a href="https://soridev.com"><img src="https://img.shields.io/badge/Web-sunops.soridev.com-0d1117?style=flat-square&color=70a5fd" alt="Portfolio" /></a>
       </p>
     </td>
     <td width="50%" valign="top">
       <img src="./assets/logo-full-dark.svg" height="36" alt="Methodis" />
       <br />
-      <sub>Estado: <b>En desarrollo activo</b></sub>
-      <p>Proyecto de software actualmente en fase de desarrollo activo y arquitectura privada.</p>
+      <sub>Organización: <a href="https://github.com/NyeStudio"> <img src="./assets/nyestudio-logo.svg" height="20" alt="NyeStudio" /> <b>NyeStudio</b></a></sub>
+      <br />
+       <sub>Estado: <b>En desarrollo activo</b></sub>
+      <br />
+      <p>Plataforma para Protocolos Científicos Ejecutables, Validación Dimensional y Reproducibilidad.</p>
       <p>
         <img src="https://img.shields.io/badge/Core-Private_Repo-161b22?style=flat-square&logo=github&logoColor=8b949e" alt="Private Repo" />
-        <a href="https://soridev.com"><img src="https://img.shields.io/badge/Updates-soridev.com-0d1117?style=flat-square&color=70a5fd" alt="Portfolio" /></a>
+        <a href="https://github.com/NyeStudio/Methodis"><img src="https://img.shields.io/badge/Docs-Público-0d1117?style=flat-square&color=00d8ff" alt="Methodis" /></a>
       </p>
     </td>
   </tr>

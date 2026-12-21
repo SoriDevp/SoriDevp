@@ -67,7 +67,7 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <img src="./assets/logo-full-dark.svg" height="36" alt="Methodis" />
+      <img src="./assets/logo-full.svg" height="36" alt="PubMethod" />
       <br />
       <sub>Organización: <a href="https://github.com/NyeStudio"> <img src="./assets/nyestudio-logo.svg" height="20" alt="NyeStudio" /> <b>NyeStudio</b></a></sub>
       <br />
@@ -76,7 +76,7 @@
       <p>Plataforma para Protocolos Científicos Ejecutables, Validación Dimensional y Reproducibilidad.</p>
       <p>
         <img src="https://img.shields.io/badge/Core-Private_Repo-161b22?style=flat-square&logo=github&logoColor=8b949e" alt="Private Repo" />
-        <a href="https://github.com/NyeStudio/Methodis"><img src="https://img.shields.io/badge/Docs-Público-0d1117?style=flat-square&color=00d8ff" alt="Methodis" /></a>
+        <a href="https://github.com/NyeStudio/PubMethod"><img src="https://img.shields.io/badge/Docs-Público-0d1117?style=flat-square&color=00d8ff" alt="PubMethod" /></a>
       </p>
     </td>
   </tr>
